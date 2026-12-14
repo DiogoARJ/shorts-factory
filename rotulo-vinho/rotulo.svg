@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="90mm" height="120mm" viewBox="0 0 900 1200">
+  <style>
+    text{font-family:"Cormorant Garamond","Garamond","EB Garamond","Times New Roman",serif;fill:#000;text-anchor:middle}
+    .caps{letter-spacing:9px;font-size:22px}
+    .small{letter-spacing:6px;font-size:17px}
+    .name{letter-spacing:16px;font-size:58px;font-weight:500}
+    .mono{font-size:120px;font-style:italic}
+    .ln{fill:none;stroke:#000}
+  </style>
+  <rect width="900" height="1200" fill="#fff"/>
+  <!-- moldura dupla -->
+  <rect x="30" y="30" width="840" height="1140" class="ln" stroke-width="2.2"/>
+  <rect x="44" y="44" width="812" height="1112" class="ln" stroke-width="0.8"/>
+
+  <text x="450" y="135" class="small">RESERVA PRIVADA</text>
+
+  <!-- monograma -->
+  <circle cx="450" cy="300" r="100" class="ln" stroke-width="1.6"/>
+  <circle cx="450" cy="300" r="90" class="ln" stroke-width="0.6"/>
+  <text x="450" y="340" class="mono">F</text>
+  <text x="450" y="432" class="small" style="font-size:14px">EST. 2026</text>
+
+  <!-- nome -->
+  <text x="458" y="545" class="name">FAMÍLIA</text>
+  <text x="450" y="595" class="caps">NOME DA FAMÍLIA</text>
+
+  <!-- filete com losango -->
+  <line x1="250" y1="640" x2="430" y2="640" class="ln" stroke-width="0.8"/>
+  <path d="M450 630 L460 640 L450 650 L440 640 Z" class="ln" stroke-width="0.8"/>
+  <line x1="470" y1="640" x2="650" y2="640" class="ln" stroke-width="0.8"/>
+
+  <!-- ilustração de linha: colina com vinha -->
+  <defs><clipPath id="hill"><path d="M230 820 C320 730 420 720 520 770 S650 800 670 820 Z"/></clipPath></defs>
+  <g class="ln">
+    <g clip-path="url(#hill)" stroke-width="0.6">
+      <path d="M270 820 L330 740 M320 820 L380 730 M370 820 L430 730 M420 820 L480 740 M470 820 L530 750 M520 820 L580 765 M570 820 L630 780 M620 820 L680 790"/>
+    </g>
+    <path d="M230 820 C320 730 420 720 520 770 S650 800 670 820" stroke-width="1.2"/>
+    <line x1="210" y1="820" x2="690" y2="820" stroke-width="1.2"/>
+  </g>
+  <circle cx="620" cy="720" r="18" class="ln" stroke-width="0.8"/>
+
+  <text x="450" y="900" class="caps">VINHO TINTO</text>
+  <text x="450" y="945" class="small">COLHEITA 2026</text>
+
+  <line x1="380" y1="985" x2="520" y2="985" class="ln" stroke-width="0.6"/>
+
+  <text x="450" y="1040" class="small" style="font-size:15px">GARRAFA N.º ______ DE 300</text>
+  <text x="450" y="1100" class="small" style="font-size:13px">PORTUGAL · 13,5% VOL · 750 ML</text>
+</svg>
