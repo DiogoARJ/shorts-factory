@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="90mm" height="120mm" viewBox="0 0 900 1200">
+  <style>
+    text{font-family:"Cormorant Garamond","Garamond","EB Garamond","Times New Roman",serif;fill:#000;text-anchor:middle}
+    .ring{font-size:34px;letter-spacing:18px}
+    .caps{letter-spacing:10px;font-size:24px}
+    .small{letter-spacing:6px;font-size:17px}
+    .mono{font-size:300px;font-style:italic}
+    .ln{fill:none;stroke:#000}
+  </style>
+  <defs>
+    <path id="arcTop" d="M215 470 A235 235 0 0 1 685 470"/>
+    <path id="arcBot" d="M200 470 A250 250 0 0 0 700 470"/>
+  </defs>
+  <rect width="900" height="1200" fill="#fff"/>
+  <rect x="30" y="30" width="840" height="1140" class="ln" stroke-width="2.2"/>
+  <rect x="44" y="44" width="812" height="1112" class="ln" stroke-width="0.8"/>
+
+  <!-- selo -->
+  <circle cx="450" cy="470" r="280" class="ln" stroke-width="2"/>
+  <circle cx="450" cy="470" r="268" class="ln" stroke-width="0.7"/>
+  <circle cx="450" cy="470" r="200" class="ln" stroke-width="0.7"/>
+  <circle cx="450" cy="470" r="188" class="ln" stroke-width="1.6"/>
+  <text class="ring"><textPath href="#arcTop" startOffset="50%">RESTOLHO</textPath></text>
+  <text class="ring" style="font-size:24px;letter-spacing:9px"><textPath href="#arcBot" startOffset="50%">RESERVA PRIVADA</textPath></text>
+  <!-- losangos laterais -->
+  <path d="M206 460 L216 470 L206 480 L196 470 Z" fill="#000"/>
+  <path d="M694 460 L704 470 L694 480 L684 470 Z" fill="#000"/>
+  <!-- monograma -->
+  <text x="450" y="570" class="mono">R</text>
+
+  <!-- campo de restolho -->
+  <g class="ln" stroke-width="1" stroke-linecap="round"><path d="M250.0 860 L245.0 850.0 M241.0 853.0 L249.0 847.0 M264.3 860 L259.6 847.5 M255.6 850.5 L263.6 844.5 M278.6 860 L274.3 837.3 M270.3 840.3 L278.3 834.3 M292.9 860 L288.9 838.7 M284.9 841.7 L292.9 835.7 M307.1 860 L303.6 826.5 M299.6 829.5 L307.6 823.5 M321.4 860 L318.2 831.4 M314.2 834.4 L322.2 828.4 M335.7 860 L332.9 817.7 M328.9 820.7 L336.9 814.7 M350.0 860 L347.5 825.5 M343.5 828.5 L351.5 822.5 M364.3 860 L362.1 810.8 M358.1 813.8 L366.1 807.8 M378.6 860 L376.8 821.1 M372.8 824.1 L380.8 818.1 M392.9 860 L391.4 805.9 M387.4 808.9 L395.4 802.9 M407.1 860 L406.1 818.2 M402.1 821.2 L410.1 815.2 M421.4 860 L420.7 803.0 M416.7 806.0 L424.7 800.0 M435.7 860 L435.4 816.7 M431.4 819.7 L439.4 813.7 M450.0 860 L450.0 802.0 M446.0 805.0 L454.0 799.0 M464.3 860 L464.6 816.7 M460.6 819.7 L468.6 813.7 M478.6 860 L479.3 803.0 M475.3 806.0 L483.3 800.0 M492.9 860 L493.9 818.2 M489.9 821.2 L497.9 815.2 M507.1 860 L508.6 805.9 M504.6 808.9 L512.6 802.9 M521.4 860 L523.2 821.1 M519.2 824.1 L527.2 818.1 M535.7 860 L537.9 810.8 M533.9 813.8 L541.9 807.8 M550.0 860 L552.5 825.5 M548.5 828.5 L556.5 822.5 M564.3 860 L567.1 817.7 M563.1 820.7 L571.1 814.7 M578.6 860 L581.8 831.4 M577.8 834.4 L585.8 828.4 M592.9 860 L596.4 826.5 M592.4 829.5 L600.4 823.5 M607.1 860 L611.1 838.7 M607.1 841.7 L615.1 835.7 M621.4 860 L625.7 837.3 M621.7 840.3 L629.7 834.3 M635.7 860 L640.4 847.5 M636.4 850.5 L644.4 844.5 M650.0 860 L655.0 850.0 M651.0 853.0 L659.0 847.0"/></g>
+  <line x1="220" y1="860" x2="680" y2="860" class="ln" stroke-width="1.3"/>
+  <line x1="290" y1="871" x2="610" y2="871" class="ln" stroke-width="0.5"/>
+  <text x="450" y="920" class="small" style="font-size:15px">VINHO TINTO</text>
+
+  <!-- campos a preencher à mão -->
+  <text x="454" y="975" class="caps" style="text-anchor:end">COLHEITA</text>
+  <line x1="479" y1="977" x2="644" y2="977" class="ln" stroke-width="0.9"/>
+
+  <line x1="300" y1="1047" x2="400" y2="1047" class="ln" stroke-width="0.9"/>
+  <text x="412" y="1045" class="small" style="text-anchor:start">% VOL · 750 ML</text>
+
+  <text x="450" y="1110" class="small" style="font-size:13px">PORTUGAL</text>
+</svg>
